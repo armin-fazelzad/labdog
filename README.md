@@ -14,7 +14,7 @@ You can install the package directly from PyPI:
 
 ```bash
 pip install labdog
-
+```
 ## 🎯 Use Cases
 
 - Mobile & web applications needing dog breed recognition
