@@ -14,3 +14,16 @@ You can install the package directly from PyPI:
 
 ```bash
 pip install labdog
+
+## 🎯 Use Cases
+
+- Mobile & web applications needing dog breed recognition
+- Veterinary software for patient record automation  
+- Pet adoption platforms for automatic breed tagging
+- Educational projects demonstrating transfer learning
+
+---
+
+## 🐶 Supported Breeds (19)
+
+Afghan Hound, Beagle, Bernese Mountain Dog, Boston Terrier, Boxer, Chihuahua, Chow Chow, Doberman Pinscher, Golden Retriever, Great Dane, Husky, Labrador Retriever, Poodle, Pug, Rottweiler, Saint Bernard, Samoyed, Shiba Inu, Siberian Husky
